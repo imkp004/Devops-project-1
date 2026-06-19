@@ -68,4 +68,39 @@ ps aux --sort=-%mem | head -5
 echo " "
 echo " "
 
+sleep 2
+echo "======================================================"
+echo "Host server Information"
+echo "======================================================"
+echo "First Command"
+echo " "
+echo " "
+hostnamectl
+echo "Second Command"
+echo " "
+echo " "
+cat /etc/os-release
+echo " "
+echo " "
 
+sleep 2
+echo "======================================================"
+echo "All The Users in the System and which one are you"
+echo "======================================================"
+echo "First Command"
+echo " "
+echo " "
+cat /etc/passwd
+echo " "
+echo " "
+sleep 2
+echo "Your Username"
+echo " "
+echo " "
+whoami
+echo " "
+echo " "
+
+echo "======================================================"
+echo "End of report"
+echo "======================================================"
